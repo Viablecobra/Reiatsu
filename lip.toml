@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Viablecobra/Reiatsu"
+version = "3.4.0"
+
+[info]
+name = "Reiatsu"
+description = "A Better Version of Discord RPC by VCX 😉"
+tags = ["QoL"]
+logo = "https://raw.githubusercontent.com/Viablecobra/Reiatsu/refs/heads/master/assets/Reiatsu.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/Reiatsu.mcmod"]
